@@ -1,0 +1,97 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+header {
+    width: 1366px;
+    height: 150px; /* Maximo de 200px, comun entre 50px a 70px */
+    background-color: rgb(255, 162, 0);
+    margin: 0 auto;
+    text-align: center;
+}
+ 
+header img{
+    height: 100%;
+}
+ 
+nav {
+    width: 1366px;
+    height: 50px; /* Entre 50 o 60 px (comun 50px) */
+    background-color: rgb(217, 180, 111);
+ 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+ 
+    overflow: hidden;
+    margin: 0 auto;
+}
+ 
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 15px 20px;
+    transition: .5s;
+}
+ 
+nav a:hover {
+    background-color: rgb(0, 0, 0);
+    transform: scale(1.2);
+    
+}
+ 
+main {
+    width: 1366px;
+    height: 2000px;
+    background-color: rgb(255, 162, 0);
+    margin: 0 auto;
+ 
+}
+ 
+.personaje {
+    width: 1200px;
+    height: 400px;
+  
+    margin-left: 33px;
+    margin-top: 80px;
+ 
+    display: inline-block;
+}
+ 
+.foto {
+    width: 300px;
+    height: 400px;
+    float: left;
+    margin-left: 33px;
+    text-align: center;
+}
+.foto img{
+    height: 100%; 
+}
+ 
+.info {
+    width: 800px;
+    height: 400px;
+    background-color: orange;
+    float: left;
+    margin-left: 30px;
+    padding: 30px;
+}
+ 
+footer {
+    width: 1366px;
+    height: 200px;
+    background-color: rgb(217, 180, 111);
+    margin: 0 auto;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer a{
+    color: rgb(0, 0, 0);
+}
